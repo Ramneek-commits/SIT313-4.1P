@@ -1,0 +1,22 @@
+.articles-section {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.articles-grid {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.article-card {
+    width: 200px;
+    font-size: 1.1rem;
+}
+
+    .article-card img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
